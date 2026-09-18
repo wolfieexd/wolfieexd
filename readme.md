@@ -95,7 +95,7 @@ Hi there! 👋 I'm **Sujan S**, a Computer Science undergraduate from SRM Instit
 
 ## 🔗 Connect with Me
 
-- 🌐 [Portfolio Website](https://wolfieexd.github.io/portfolio)
+- 🌐 [Portfolio Website](https://sujans.vercel.app/)
 - 🐙 [GitHub Profile](https://github.com/wolfieexd)
 - 📫 [Email Me](mailto:sujans1411@gmail.com)
 
