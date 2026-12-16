@@ -52,7 +52,7 @@ Computer Science undergraduate at **SRM IST, Chennai (2023–2027)**, building i
 | **L&T Construction** | Project Intern · AI & enterprise automation | Jun–Jul 2025 |
 | **Edunet Foundation & Microsoft** | AI Intern · Machine learning | May–Jun 2025 |
 
-**Distinctions:** 2× UCO Gold Medalist · JEE Main 95.25 percentile · SRMJEEE AIR 1527 · 25% Merit Scholarship
+**Distinctions:** 2× UCO Gold Medalist · JEE Main 2023 - 95.25 percentile · SRMJEEE AIR 1527 · 25% Merit Scholarship
 
 ### 05 / DEVELOPMENT ACTIVITY
 
