@@ -115,7 +115,7 @@ With hands-on experience in research, prototyping, intelligent workflow developm
 | **OP-01 / QuteMail** | Secure email system exploring quantum key distribution and encrypted communication. | Python, Amazon Braket, QKD, AES, IMAP/SMTP |
 | **OP-02 / AI-Powered Target Recognition** | Real-time object detection, surveillance inputs, automated alerts and incident logging. | Python, YOLO, OpenCV, SQLite, CUDA |
 | **OP-03 / SentinelIQ** | Multi-agent security operations prototype for threat analysis and incident investigation. | FastAPI, React, RAG, FAISS |
-| **OP-04 / Project Cerberus** | Security-focused engineering project featured in the [portfolio archive](https://sujans.vercel.app/). | See portfolio |
+| **OP-04 / Project Cerberus** | Security-focused engineering project featured in the [portfolio archive](https://sujans.vercel.app/). | Python, PySide6, Argon2id, AES-256-GCM, SQLite |
 | **OP-05 / ScoreVision** | Automated OMR evaluation using computer vision. | Python, OpenCV, Flask, MySQL |
 | **OP-06 / Project Kisan** | AI-powered agricultural assistance integrating crop diagnosis, market intelligence and scheme navigation. | Google ADK, Gemini, Vertex AI, Python |
 
