@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B100D,50:263529,100:0B100D&amp;height=175&amp;text=SUJAN%20S&amp;fontSize=64&amp;fontColor=E1E7DC&amp;fontAlignY=40&amp;desc=OPERATION%20SS-001%20%2F%20DEVELOPER%20DOSSIER&amp;descSize=14&amp;descAlignY=76" alt="Sujan S — Developer Dossier"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B100D,50:263529,100:0B100D&amp;height=175&amp;text=SUJAN%20S&amp;fontSize=64&amp;fontColor=E1E7DC&amp;fontAlignY=40&amp;desc=OPERATION%20SS-021%20%2F%20DEVELOPER%20DOSSIER&amp;descSize=14&amp;descAlignY=76" alt="Sujan S — Developer Dossier"/>
 
 `SUBJECT SS-021` · `CHENNAI, IN` · `ACTIVE`
 
@@ -52,7 +52,7 @@ Computer Science undergraduate at **SRM IST, Chennai (2023–2027)**, building i
 | **L&T Construction** | Project Intern · AI & enterprise automation | Jun–Jul 2025 |
 | **Edunet Foundation & Microsoft** | AI Intern · Machine learning | May–Jun 2025 |
 
-**Distinctions:** 2× UCO Gold Medalist · SRMJEEE AIR 1527 · 25% Merit Scholarship
+**Distinctions:** 2× UCO Gold Medalist · JEE Main 95.25 percentile · SRMJEEE AIR 1527 · 25% Merit Scholarship
 
 ### 05 / DEVELOPMENT ACTIVITY
 
